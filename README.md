@@ -1,1 +1,1 @@
-# up-board-multi-college-result-analyzer
+# up-board-multi-college-result-analyzer for colleges
